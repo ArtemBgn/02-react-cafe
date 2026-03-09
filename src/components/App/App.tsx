@@ -1,10 +1,10 @@
 import { useState } from "react";
-import type { VoteType, Votes } from "../types/votes";
+import type { VoteType, Votes } from "../../types/votes";
 import css from "./App.module.css";
-import CafeInfo from "./CafeInfo/CafeInfo";
-import { VoteOptions } from "./VoteOptions/VoteOptions";
-import { VoteStats } from "./VoteStats/VoteStats";
-import { Notification } from "./Notification/Notification";
+import CafeInfo from "../CafeInfo/CafeInfo";
+import { VoteOptions } from "../VoteOptions/VoteOptions";
+import { VoteStats } from "../VoteStats/VoteStats";
+import { Notification } from "../Notification/Notification";
 // import clsx from "clsx";
 
 function App() {
